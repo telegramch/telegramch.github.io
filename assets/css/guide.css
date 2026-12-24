@@ -32,3 +32,5 @@
 .guide-footer{margin:30px 0 0;background:#fff;border-top:1px solid #dce4ec;text-align:center;padding:2rem 1rem;color:#526071}
 .guide-footer p{margin:.5rem 0}
 @media(max-width:736px){.guide-content{margin:16px auto;width:calc(100% - 24px)}.guide-header .container{gap:.6rem}.guide-header nav{font-size:.9rem}}
+
+.guide-header nav a[aria-current="page"]{color:#146c9a;font-weight:700;text-decoration:underline;text-underline-offset:4px}
