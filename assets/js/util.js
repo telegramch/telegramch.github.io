@@ -21,6 +21,7 @@
 				'<a ' +
 					'class="link depth-' + indent + '"' +
 					( (typeof target !== 'undefined' && target != '') ? ' target="' + target + '"' : '') +
+					( target == '_blank' ? ' rel="noopener noreferrer"' : '') +
 					( (typeof href !== 'undefined' && href != '') ? ' href="' + href + '"' : '') +
 				'>' +
 					'<span class="indent-' + indent + '"></span>' +
@@ -156,6 +157,12 @@
 							if (!href || href == '#' || href == '' || href == '#' + id)
 								return;
 
+							// Keep native new-tab opening within the click event.
+							if (target == '_blank') {
+								$this._hide();
+								return;
+							}
+
 							// Cancel original event.
 								event.preventDefault();
 								event.stopPropagation();
@@ -166,10 +173,7 @@
 							// Redirect to href.
 								window.setTimeout(function() {
 
-									if (target == '_blank')
-										window.open(href);
-									else
-										window.location.href = href;
+									window.location.href = href;
 
 								}, config.delay + 10);
 

@@ -34,3 +34,30 @@
 @media(max-width:736px){.guide-content{margin:16px auto;width:calc(100% - 24px)}.guide-header .container{gap:.6rem}.guide-header nav{font-size:.9rem}}
 
 .guide-header nav a[aria-current="page"]{color:#146c9a;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+
+/* Contact CTA shared by the desktop, guide and mobile navigation. */
+.guide-header nav{align-items:center}
+#nav > ul > li > a.nav-contact,
+.guide-header nav a.nav-contact,
+#navPanel a.link[href="https://t.me/Hanstarget"]{
+  display:inline-flex;align-items:center;justify-content:center;
+  background:#0878c5;color:#fff;border:0;border-radius:6px;
+  padding:.48em 1.05em;font-weight:700;line-height:1.5;
+  text-decoration:none;white-space:nowrap;
+  transition:background-color .2s ease;
+}
+#nav > ul > li > a.nav-contact > span,
+#nav > ul > li:hover > a.nav-contact > span{color:#fff;letter-spacing:0}
+#nav > ul > li > a.nav-contact:hover,
+.guide-header nav a.nav-contact:hover,
+#navPanel a.link[href="https://t.me/Hanstarget"]:hover{
+  background:#08649f;color:#fff;
+}
+#nav > ul > li > a.nav-contact:focus-visible,
+.guide-header nav a.nav-contact:focus-visible,
+#navPanel a.link[href="https://t.me/Hanstarget"]:focus-visible{
+  outline:3px solid #72c6ff;outline-offset:3px;
+}
+#navPanel a.link[href="https://t.me/Hanstarget"]{
+  display:flex;margin:10px 15px;height:auto;padding:10px 14px;
+}
